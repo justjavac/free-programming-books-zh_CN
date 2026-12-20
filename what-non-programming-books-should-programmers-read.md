@@ -1,4 +1,4 @@
-在 stackoverflow 上有人提问 [程序员应该阅读的非编程类书籍有哪些？](http://stackoverflow.com/q/38210/343194) 本来只想整理编程类书籍，
+在 stackoverflow 上有人提问 [程序员应该阅读的非编程类书籍有哪些？](https://stackoverflow.com/q/38210/343194) 本来只想整理编程类书籍，
 不过突然眼前一亮，发现了《The Art of War - Sun Tzu》回答者的推荐说明引用 Wikipedia 上的：
 
 亚马逊提供免费的　Kindle　版读本：[孙子兵法](http://www.amazon.cn/gp/product/B00AA7KMKG/ref=as_li_ss_tl?ie=UTF8&camp=536&creative=3132&creativeASIN=B00AA7KMKG&linkCode=as2&tag=favbook-23)
@@ -94,7 +94,7 @@ R·P·费曼，他因盘子电动力学方面的研究荣获诺贝尔物理学�
 
 ## 《别让我思考》Don't Make Me Think
 
-先推荐一篇知乎上的文章：[Chrome 浏览器的哪些设计符合「Don't make me think」原则？](http://www.zhihu.com/question/20564451)
+先推荐一篇知乎上的文章：[Chrome 浏览器的哪些设计符合「Don't make me think」原则？](https://www.zhihu.com/question/20564451)
 
 在豆瓣和亚马逊搜索了很久中文版，居然没找到，不得已求助 Google，原来被翻译成了[《点石成金:访客至上的网页设计秘笈》](http://www.amazon.cn/gp/product/B0011BTJV8/ref=as_li_ss_tl?ie=UTF8&camp=536&creative=3132&creativeASIN=B0011BTJV8&linkCode=as2&tag=favbook-23)。
 
