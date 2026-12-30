@@ -239,6 +239,7 @@
 
 * [ElasticSearch 权威指南](https://www.gitbook.com/book/fuxiaopang/learnelasticsearch/details) :worried:
 * [Logstash 最佳实践](https://github.com/chenryn/logstash-best-practice-cn)
+* [LogBrew OpenTelemetry 可观测性指南](https://docs.logbrew.co/zh-Hans/guides/opentelemetry)（免费中文文档，涵盖 OTLP/HTTP 日志、链路追踪、指标与错误监控接入）
 
 [返回目录](#目录)
 
