@@ -500,6 +500,7 @@
 * [JSSE 参考指南](https://github.com/waylau/jsse-reference-guide)
 * [Java开源实现及最佳实践](https://github.com/biezhi/jb)
 * [Java 编程要点](https://github.com/waylau/essential-java)
+* [深入浅出Java多线程](https://github.com/RedSpider1/concurrent)
 * [Think Java](http://www.ituring.com.cn/minibook/69) :worried:
 * [Java 8 简明教程](https://github.com/wizardforcel/modern-java-zh)
 * [On Java 8 中文版](https://github.com/LingCoder/OnJava8) (翻译中)
